@@ -26,7 +26,7 @@ h1 { line-height: 1.25; } h2 { margin: 32px 0 8px; font-size: 1.2rem; } p { marg
 <ul>
 <li>Account: your email address, username, user number and registration date. Your password is handled by Firebase Authentication; we can't see it.</li>
 <li>If you sign in with Google: the name, email address and profile photo link of your Google account.</li>
-<li>Account state: a points field and whether the account is active.</li>
+<li>Account state: a points field and whether the account is active or suspended.</li>
 <li>Cover photos: the images you upload for your apps and their upload date. Other signed-in members can see them.</li>
 <li>Messages: your address and message if you email us. We use them to answer you.</li>
 <li>Security: your IP address and device or app information when you sign in.</li>
@@ -47,6 +47,7 @@ h1 { line-height: 1.25; } h2 { margin: 32px 0 8px; font-size: 1.2rem; } p { marg
 <h2>Who receives it?</h2>
 <ul>
 <li>Google: we use Firebase Authentication for sign-in and Cloud Firestore for profiles and covers. Firebase Authentication processes data in the USA, so your data is transferred abroad.</li>
+<li>The admin: to run the community, the Tester Guild admin can see your username, email address, registration date and account state.</li>
 <li>Google Group: if you join the shared group for closed tests, your membership is kept by Google. You join the tests themselves through Google Play. You can leave the group at any time.</li>
 <li>Authorities: only when the law requires it.</li>
 </ul>
