@@ -28,14 +28,17 @@ h1 { line-height: 1.25; } h2 { margin: 32px 0 8px; font-size: 1.2rem; } p { marg
 <li>Google ile girersen: Google hesabındaki ad, e-posta adresi ve profil fotoğrafı bağlantısı.</li>
 <li>Hesap durumu: puan alanı ve hesabın etkin veya askıda olup olmadığı.</li>
 <li>Kapak fotoğrafları: uygulamaların için yüklediğin görseller ve yükleme tarihi. Bunları giriş yapmış diğer üyeler görebilir.</li>
+<li>Profil: kullanıcı adın, kütüphanendeki Play Store bağlantılı uygulamaların, kaç uygulama denediğin ve kaç gün test yaptığın. Giriş yapmış üyeler görebilir, en aktif 20 üye sıralamada yer alır.</li>
+<li>Pack'ler: hangi Pack'e hangi uygulamayla katıldığın, Pack'teki uygulamalardan hangilerinin telefonunda kurulu olduğu ve hangilerini hangi gün test ettiğin. Giriş yapmış üyeler görebilir.</li>
+<li>Coin: bakiyen ve Coin hareketlerin. Yalnızca sen ve yönetici görebilir.</li>
+<li>Yayınladığın uygulamalar ve geri bildirimler: Ana Sayfa'da yayınladığın uygulamaları giriş yapmış herkes görür. Yazdığın geri bildirimi, kullanıcı adınla birlikte uygulamanın sahibi ve yönetici görür.</li>
 <li>Yazışmalar: bize e-posta gönderirsen adresin ve mesajın. İsteğini yanıtlamak için kullanırız.</li>
 <li>Güvenlik: girişlerde IP adresin ve cihaz ya da uygulama bilgin.</li>
 </ul>
 <h2>Telefonunda kalanlar</h2>
 <ul>
-<li>Kütüphanene eklediğin uygulamaların listesi ve simgeleri, dil, tema ve diğer tercihlerin telefonunda saklanır. Android yedeklemesi açıksa Google hesabındaki yedeğe girebilir.</li>
-<li>Test edeceğin uygulamanın kurulu olup olmadığına ve bizim uygulamamızdan ne kadar süre ayrıldığına telefonunda bakılır. Bu bilgi bize gönderilmez. Kurulu uygulamalarının listesini toplamayız.</li>
-<li>Pack ve Coin bölümleri şu an örnek veriyle çalışır. Oradaki testlerin ve geri bildirimlerin bize gönderilmez. Bu bölümler sunucuya geçmeden önce bu metin güncellenir.</li>
+<li>Kütüphanene eklediğin uygulamaların listesi, dil, tema ve diğer tercihlerin telefonunda saklanır. Android yedeklemesi açıksa Google hesabındaki yedeğe girebilir.</li>
+<li>Test edeceğin uygulamanın kurulu olup olmadığına ve bizim uygulamamızdan ne kadar süre ayrıldığına telefonunda bakılır. Pack'lerde yalnızca o Pack'in uygulamaları için kurulu bilgisi ve test günü kaydedilir. Diğer kurulu uygulamalarının listesini toplamayız.</li>
 </ul>
 <h2>Neden ve hangi hukuki sebeple?</h2>
 <ul>
@@ -46,7 +49,7 @@ h1 { line-height: 1.25; } h2 { margin: 32px 0 8px; font-size: 1.2rem; } p { marg
 <p>Veriler, uygulamayı kullanırken otomatik yollarla veya senin yazmanla toplanır.</p>
 <h2>Kimlerle paylaşılıyor?</h2>
 <ul>
-<li>Google: Giriş için Firebase Authentication, profil ve kapaklar için Cloud Firestore kullanıyoruz. Firebase Authentication verileri ABD'de işler. Yani verilerin yurt dışına aktarılır.</li>
+<li>Google: Giriş için Firebase Authentication, profiller, Pack'ler, Coin'ler, geri bildirimler ve kapaklar için Cloud Firestore kullanıyoruz. Firebase Authentication verileri ABD'de işler. Yani verilerin yurt dışına aktarılır.</li>
 <li>Yönetici: Tester Guild yöneticisi, topluluğu yönetmek için kullanıcı adını, e-posta adresini, kayıt tarihini ve hesap durumunu görebilir.</li>
 <li>Google Grubu: Kapalı testler için ortak gruba katılırsan üyeliğin Google'da tutulur. Test ettiğin uygulamalara Google Play üzerinden katılırsın. Gruptan istediğin zaman ayrılabilirsin.</li>
 <li>Yetkili kurumlar: yalnızca kanun gerektirirse.</li>
@@ -59,7 +62,7 @@ h1 { line-height: 1.25; } h2 { margin: 32px 0 8px; font-size: 1.2rem; } p { marg
 <li>Kapak fotoğrafı, sen değiştirince veya uygulamayı kütüphanenden silince silinir. İnternet yoksa silme yapılamaz, bağlanınca yeniden denemen gerekir.</li>
 </ul>
 <h2>Hesabını ve verilerini silme</h2>
-<p>Ayarlar'da "Hesabı sil"e dokun ve açılan e-postayı gönder. Uygulamayı kaldırdıysan kayıtlı e-posta adresinden <a href="mailto:centralalge@gmail.com">centralalge@gmail.com</a> adresine "Hesabımı sil" yaz. Hesabını, profilini ve kapaklarını en geç 7 gün içinde sileriz. Telefonundaki veriler, uygulamayı kaldırdığında veya uygulama verilerini temizlediğinde silinir.</p>
+<p>Ayarlar'da "Hesabı sil"e dokun ve açılan e-postayı gönder. Uygulamayı kaldırdıysan kayıtlı e-posta adresinden <a href="mailto:centralalge@gmail.com">centralalge@gmail.com</a> adresine "Hesabımı sil" yaz. Hesabını, profilini, Coin ve Pack kayıtlarını, geri bildirimlerini ve kapaklarını en geç 7 gün içinde sileriz. Telefonundaki veriler, uygulamayı kaldırdığında veya uygulama verilerini temizlediğinde silinir.</p>
 <h2>Hakların</h2>
 <p>KVKK madde 11 uyarınca verilerinin işlenip işlenmediğini öğrenebilir, bilgi isteyebilir, amacına uygun kullanılıp kullanılmadığını ve kimlere aktarıldığını öğrenebilirsin. Düzeltilmesini veya silinmesini, bunun aktarılan kişilere bildirilmesini isteyebilirsin. Yalnızca otomatik analizle aleyhine çıkan bir sonuca itiraz edebilir, zararın varsa giderilmesini talep edebilirsin.</p>
 <p>Başvurunu <a href="mailto:centralalge@gmail.com">centralalge@gmail.com</a> adresine gönder. En geç 30 gün içinde ücretsiz yanıtlarız. Yanıtımız yetersiz kalırsa Kişisel Verileri Koruma Kurulu'na şikayet edebilirsin. Avrupa Birliği'nde yaşıyorsan bulunduğun ülkenin veri koruma kurumuna da başvurabilirsin.</p>
